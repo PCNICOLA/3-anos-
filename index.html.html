@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3 Anos de Nós ❤️</title>
+    <style>
+        :root {
+            --bg: #0f0f13;
+            --card: #1a1a24;
+            --accent: #ff4d6d;
+            --text: #f8f9fa;
+            --muted: #adb5bd;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; padding: 20px; text-align: center; }
+        .container { max-width: 500px; margin: 0 auto; }
+        
+        header { padding: 30px 0; }
+        h1 { font-size: 2rem; color: var(--accent); margin-bottom: 8px; }
+        .subtitle { color: var(--muted); font-size: 0.95rem; }
+
+        /* Contador */
+        .counter-box {
+            background: var(--card);
+            border: 1px solid rgba(255, 77, 109, 0.3);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+        }
+        .timer { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 15px; }
+        .time-unit { background: rgba(255,255,255,0.05); padding: 10px 5px; border-radius: 10px; }
+        .time-unit span { display: block; font-size: 1.4rem; font-weight: bold; color: var(--accent); }
+        .time-unit small { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; }
+
+        /* Timeline / Fotos */
+        .timeline { margin: 30px 0; text-align: left; }
+        .memory-card {
+            background: var(--card);
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 24px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .memory-card img { width: 100%; height: 260px; object-fit: cover; display: block; }
+        .memory-content { padding: 16px; }
+        .memory-date { color: var(--accent); font-size: 0.8rem; font-weight: bold; }
+        .memory-title { font-size: 1.15rem; margin: 4px 0 8px; }
+        .memory-text { color: var(--muted); font-size: 0.9rem; }
+
+        /* Vale-Desejos (WhatsApp) */
+        .vouchers { margin: 30px 0; }
+        .vouchers h2 { font-size: 1.3rem; margin-bottom: 12px; }
+        .voucher-btn {
+            display: block;
+            width: 100%;
+            background: linear-gradient(135deg, #ff4d6d, #c9184a);
+            color: white;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .voucher-btn:active { transform: scale(0.98); }
+
+        footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); padding-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Feliz 3 Anos, Meu Amor! ❤️</h1>
+            <p class="subtitle">Desde 14 de Dezembro de 2023 escrevendo a nossa história.</p>
+        </header>
+
+        <!-- Contador ao Vivo -->
+        <div class="counter-box">
+            <p>Estamos juntos há exatamente:</p>
+            <div class="timer">
+                <div class="time-unit"><span id="days">0</span><small>Dias</small></div>
+                <div class="time-unit"><span id="hours">0</span><small>Horas</small></div>
+                <div class="time-unit"><span id="minutes">0</span><small>Min</small></div>
+                <div class="time-unit"><span id="seconds">0</span><small>Seg</small></div>
+            </div>
+        </div>
+
+        <!-- Memórias -->
+        <section class="timeline">
+            <div class="memory-card">
+                <img src="fotos/foto1.jpeg" alt="Primeira foto juntos">
+                <div class="memory-content">
+                    <span class="memory-date">junho • 2024</span>
+                    <h3 class="memory-title">Onde tudo começou</h3>
+                    <p class="memory-text">O dia em que a gente decidiu caminhar juntos. Mal sabia eu que seriam os melhores anos da minha vida.</p>
+                </div>
+            </div>
+
+            <div class="memory-card">
+            <img src="fotos/foto2.jpeg" alt="Momento especial">
+                <div class="memory-content">
+                    <span class="memory-date">2024 — 2025</span>
+                    <h3 class="memory-title">Nossas aventuras</h3>
+                    <p class="memory-text">Cada risada, cada rolê e cada momento simples que você transforma em algo inesquecível.</p>
+                </div>
+            </div>
+
+            <div class="memory-card">
+                <img src="fotos/foto3.jpeg" alt="Hoje">
+                <div class="memory-content">
+                    <span class="memory-date">14 DE DEZEMBRO • 2026</span>
+                    <h3 class="memory-title">3 Anos e contando...</h3>
+                    <p class="memory-text">Obrigado por ser minha parceira de vida. Que venham muitos outros anos pela frente!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vale-Desejos -->
+        <section class="vouchers">
+            <h2>🎁 Seus Vale-Presentes</h2>
+            <p class="subtitle" style="margin-bottom: 15px;">Toque em um para resgatar agora no meu WhatsApp:</p>
+            
+            <!-- TROQUE O NÚMERO 37999284870 PELO SEU NÚMERO COM DDD -->
+            <a class="voucher-btn" href="https://wa.me/5537999284870?text=Oi%20amor!%20Quero%20resgatar%20meu%20VALE%20JANTAR%20ESPECIAL%20de%203%20anos%20%E2%9D%A4%EF%B8%8F" target="_blank">
+                🍽️ Vale Jantar no Lugar que Você Escolher
+            </a>
+            <a class="voucher-btn" href="https://wa.me/5537999284870?text=Oi%20amor!%20Quero%20resgatar%20meu%20VALE%20MASSAGEM%20RELAXANTE%20hoje%20%F0%9F%98%8C" target="_blank">
+                💆‍♀️ Vale Massagem Sem Reclamar
+            </a>
+            <a class="voucher-btn" href="https://wa.me/5537999284870?text=Oi%20amor!%20Quero%20resgatar%20meu%20VALE%20PASSEIO%20SURPRESA%20%F0%9F%9A%97" target="_blank">
+                ✨ Vale Passeio / Sobremesa Favorita
+            </a>
+        </section>
+
+        <footer>
+            Feito com código e muito amor só para você. ❤️
+        </footer>
+    </div>
+
+    <script>
+        // Data de início: 14 de Dezembro de 2023 às 00:00:00
+        const startDate = new Date("2023-12-14T00:00:00").getTime();
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            const diff = now - startDate;
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days;
+            document.getElementById("hours").innerText = hours;
+            document.getElementById("minutes").innerText = minutes;
+            document.getElementById("seconds").innerText = seconds;
+        }
+
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
